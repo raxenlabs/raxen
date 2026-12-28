@@ -1,0 +1,4 @@
+onnxruntime
+tokenizers<1  # Raxen-v3 needs tokenizers below 1.0
+numpy
+huggingface_hub  # only to download the model file
