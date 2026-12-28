@@ -96,7 +96,7 @@ pip install -r requirements.txt
 **2. Download the model file** (42 MB) from Hugging Face into the same folder.
 
 ```bash
-python -c "from huggingface_hub import hf_hub_download; hf_hub_download('raxenlabs/Raxen-v3', 'raxen-v3.onnx', local_dir='.')"
+python -c "from huggingface_hub import snapshot_download; snapshot_download('raxenlabs/Raxen-v3', allow_patterns=['raxen-v3.onnx', 'config.json'], local_dir='.')"
 ```
 
 **3. Use it.**
