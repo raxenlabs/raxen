@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://raxen-demo.vercel.app/"><img alt="Try it live" src="https://img.shields.io/badge/try_it-live_demo-22d3ee?style=flat-square"></a>
+  <a href="https://raxen-demo.vercel.app/"><img alt="Try it live" src="https://img.shields.io/badge/try_it-live_demo-0e7490?style=flat-square&labelColor=0b1424"></a>
   <a href="https://huggingface.co/raxenlabs/Raxen-v3"><img alt="Hugging Face" src="https://img.shields.io/badge/%F0%9F%A4%97_hugging_face-Raxen--v3-0b1424?style=flat-square"></a>
   <a href="#licence"><img alt="Licence CC BY-NC 4.0" src="https://img.shields.io/badge/licence-CC_BY--NC_4.0-0b1424?style=flat-square"></a>
 </p>
