@@ -245,3 +245,5 @@ Copyright © 2026 Ravindu Senanayake.<br>
 Raxen-v3 is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International Licence (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).<br>
 Raxen™ and the Raxen logo are trademarks of Ravindu Senanayake. This licence does not grant permission to use these trademarks.<br>
 The training data is private and is not released.
+
+Commercial use needs a separate licence. Email [raxenlabs@gmail.com](mailto:raxenlabs@gmail.com).
